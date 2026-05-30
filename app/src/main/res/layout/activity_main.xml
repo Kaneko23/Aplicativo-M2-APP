@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/telaLogin"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#030712">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculadora"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Acesse sua conta"
+        android:textSize="16sp"
+        android:textColor="#9CA3AF"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="36dp" />
+
+    <EditText
+        android:id="@+id/edtCpf"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="CPF"
+        android:inputType="number"
+        android:maxLength="11"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#9CA3AF"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/fundo_campo_dark" />
+
+    <EditText
+        android:id="@+id/edtSenha"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:hint="Senha"
+        android:inputType="textPassword"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#9CA3AF"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:layout_marginBottom="28dp"
+        android:background="@drawable/fundo_campo_dark" />
+
+    <Button
+        android:id="@+id/btnEntrar"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="Entrar"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB" />
+
+</LinearLayout>
